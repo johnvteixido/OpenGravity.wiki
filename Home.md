@@ -1,2 +1,37 @@
-# OpenGravity Wiki
-Welcome to the official OpenGravity documentation!
+# Welcome to OpenGravity Wiki
+
+**OpenGravity** is a commercial-grade, fully local, open-source AI IDE that mirrors the agent-first philosophy of Google Antigravity—but runs 100% on your hardware. Zero data leaves your machine.
+
+---
+
+## 🌟 Key Features
+
+- **🤖 Agent-First Development** — AI agents plan, code, test, and verify autonomously.
+- **🔒 100% Local & Private** — All inference runs on your machine via Ollama.
+- **🛡️ Security Sandbox** — Declarative filesystem and network policy, plus audit logging.
+- **📦 Artifact System** — Auto-generates task lists, implementation plans, and walkthroughs.
+- **🌐 Browser Automation** — Agents can control a real browser to test your app.
+- **🖥️ Standalone App** — Native desktop app for Windows, Linux, and macOS.
+- **🧠 Multi-Agent Orchestration** — Parallel agents for complex workflows.
+- **⚡ Ollama Auto-Setup** — Guided installer if Ollama isn't detected.
+
+---
+
+## 🚀 Quick Start Guide
+
+### 1. Prerequisites
+- **OS:** Windows 10+, macOS 12+, or Ubuntu 20.04+
+- **Hardware:** 8 GB RAM minimum (16 GB recommended), GPU optional but recommended.
+- **Local LLM:** [Ollama](https://ollama.com/download) (OpenGravity will help install this automatically).
+
+### 2. Installation
+Download the latest release from our [Releases page](https://github.com/johnvteixido/OpenGravity/releases) matching your operating system. Launch the setup wizard, select an initial model (like `llama3.2` or `deepseek-r1`), and start building!
+
+---
+
+## 📚 Further Reading
+
+Explore the dedicated documentation pages to dive deeper into OpenGravity:
+
+- [Security Model](Security-Model) - How OpenGravity isolates agent tools and secures your private data.
+- [Architecture](Architecture) - Understand the data flow between the GUI, Agent Server, and Ollama.
