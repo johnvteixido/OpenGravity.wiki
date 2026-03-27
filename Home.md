@@ -13,7 +13,21 @@
 - **🌐 Browser Automation** — Agents can control a real browser to test your app.
 - **🖥️ Standalone App** — Native desktop app for Windows, Linux, and macOS.
 - **🧠 Multi-Agent Orchestration** — Parallel agents for complex workflows.
-- **⚡ Ollama Auto-Setup** — Guided installer if Ollama isn't detected.
+- **🦞 NemoClaw & OpenClaw Integration** — Seamlessly connect with NVIDIA NemoClaw and OpenClaw for massive-scale agent coordination and specialized workflow executions.
+- **👁️ Multi-Modal Vision** — Agents can natively understand screen captures and image assets for UI-driven workflows.
+- **🔌 Extensible Plugin API** — Easily write custom tools in Python or Node.js and hot-reload them without restarting the sandbox.
+- **☁️ E2E Encrypted Sync** — Optionally sync your secure workspaces and memory states across devices.
+
+---
+
+## ⚖️ Licensing
+
+OpenGravity is available under a **Dual-License Model**:
+
+- **Non-Commercial / Personal Use**: Free of charge for individuals, students, and non-profit organizations.
+- **Commercial Use**: Organizations and individuals using OpenGravity for for-profit activities must purchase a **Commercial License**.
+
+For inquiries, please contact: [johnvteixido@gmail.com](mailto:johnvteixido@gmail.com)
 
 ---
 
