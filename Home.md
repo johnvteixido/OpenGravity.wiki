@@ -8,7 +8,7 @@
 
 - **🤖 Agent-First Development** — AI agents plan, code, test, and verify autonomously.
 - **🔒 100% Local & Private** — All inference runs on your machine via Ollama.
-- **🛡️ Security Sandbox** — Declarative filesystem and network policy, plus audit logging.
+- **🛡️ Hardened Security Core** — Native Rust-powered filesystem and network policy, plus audit logging.
 - **📦 Artifact System** — Auto-generates task lists, implementation plans, and walkthroughs.
 - **🌐 Browser Automation** — Agents can control a real browser to test your app.
 - **🖥️ Standalone App** — Native desktop app for Windows, Linux, and macOS.
